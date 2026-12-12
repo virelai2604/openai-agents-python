@@ -15,19 +15,30 @@
         <link rel="next" href="../../voice/quickstart/">
       
       
+        
+          <link rel="alternate" href="../../../realtime/guide/" hreflang="en">
+        
+          <link rel="alternate" href="./" hreflang="ja">
+        
+          <link rel="alternate" href="../../../ko/realtime/guide/" hreflang="ko">
+        
+          <link rel="alternate" href="../../../zh/realtime/guide/" hreflang="zh">
+        
+      
+      
       <link rel="icon" href="../../../images/favicon-platform.svg">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.6.16">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.7">
     
     
       
-        <title>リアルタイムエージェントガイド - OpenAI Agents SDK</title>
+        <title>Realtime エージェントガイド - OpenAI Agents SDK</title>
       
     
     
-      <link rel="stylesheet" href="../../../assets/stylesheets/main.7e37652d.min.css">
+      <link rel="stylesheet" href="../../../assets/stylesheets/main.ec1eaa64.min.css">
       
         
-        <link rel="stylesheet" href="../../../assets/stylesheets/palette.06af60db.min.css">
+        <link rel="stylesheet" href="../../../assets/stylesheets/palette.ab4e12ef.min.css">
       
       
 
@@ -58,7 +69,6 @@
 
     
     
-    
   </head>
   
   
@@ -76,7 +86,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#_1" class="md-skip">
+        <a href="#realtime" class="md-skip">
           コンテンツにスキップ
         </a>
       
@@ -111,7 +121,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              リアルタイムエージェントガイド
+              Realtime エージェントガイド
             
           </span>
         </div>
@@ -206,7 +216,7 @@
         <a href="https://github.com/openai/openai-agents-python" title="リポジトリへ" class="md-source" data-md-component="source">
   <div class="md-source__icon md-icon">
     
-    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.0.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path fill="currentColor" d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
   </div>
   <div class="md-source__repository">
     openai-agents-python
@@ -251,7 +261,7 @@
       <a href="https://github.com/openai/openai-agents-python" title="リポジトリへ" class="md-source" data-md-component="source">
   <div class="md-source__icon md-icon">
     
-    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.0.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path fill="currentColor" d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
   </div>
   <div class="md-source__repository">
     openai-agents-python
@@ -273,9 +283,14 @@
   
   
   <span class="md-ellipsis">
+    
+  
     はじめに
+  
+
     
   </span>
+  
   
 
       </a>
@@ -295,9 +310,14 @@
   
   
   <span class="md-ellipsis">
+    
+  
     クイックスタート
+  
+
     
   </span>
+  
   
 
       </a>
@@ -317,9 +337,14 @@
   
   
   <span class="md-ellipsis">
+    
+  
     設定
+  
+
     
   </span>
+  
   
 
       </a>
@@ -357,9 +382,14 @@
   
   
   <span class="md-ellipsis">
+    
+  
     ドキュメント
+  
+
     
   </span>
+  
   
 
             <span class="md-nav__icon md-icon"></span>
@@ -368,7 +398,11 @@
         <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="true">
           <label class="md-nav__title" for="__nav_4">
             <span class="md-nav__icon md-icon"></span>
-            ドキュメント
+            
+  
+    ドキュメント
+  
+
           </label>
           <ul class="md-nav__list" data-md-scrollfix>
             
@@ -384,9 +418,14 @@
   
   
   <span class="md-ellipsis">
+    
+  
     エージェント
+  
+
     
   </span>
+  
   
 
       </a>
@@ -420,9 +459,14 @@
   
   
   <span class="md-ellipsis">
+    
+  
     Sandbox エージェント
+  
+
     
   </span>
+  
   
 
             <span class="md-nav__icon md-icon"></span>
@@ -431,7 +475,11 @@
         <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_2_label" aria-expanded="false">
           <label class="md-nav__title" for="__nav_4_2">
             <span class="md-nav__icon md-icon"></span>
-            Sandbox エージェント
+            
+  
+    Sandbox エージェント
+  
+
           </label>
           <ul class="md-nav__list" data-md-scrollfix>
             
@@ -447,9 +495,14 @@
   
   
   <span class="md-ellipsis">
+    
+  
     クイックスタート
+  
+
     
   </span>
+  
   
 
       </a>
@@ -470,9 +523,14 @@
   
   
   <span class="md-ellipsis">
+    
+  
     概念
+  
+
     
   </span>
+  
   
 
       </a>
@@ -493,9 +551,42 @@
   
   
   <span class="md-ellipsis">
+    
+  
     Sandbox クライアント
+  
+
     
   </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../sandbox/custom-providers/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    サンドボックスプロバイダーの構築
+  
+
+    
+  </span>
+  
   
 
       </a>
@@ -516,9 +607,14 @@
   
   
   <span class="md-ellipsis">
+    
+  
     エージェントメモリ
+  
+
     
   </span>
+  
   
 
       </a>
@@ -562,9 +658,14 @@
   
   
   <span class="md-ellipsis">
+    
+  
     リアルタイムエージェント
+  
+
     
   </span>
+  
   
 
             <span class="md-nav__icon md-icon"></span>
@@ -573,7 +674,11 @@
         <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_3_label" aria-expanded="true">
           <label class="md-nav__title" for="__nav_4_3">
             <span class="md-nav__icon md-icon"></span>
-            リアルタイムエージェント
+            
+  
+    リアルタイムエージェント
+  
+
           </label>
           <ul class="md-nav__list" data-md-scrollfix>
             
@@ -589,9 +694,14 @@
   
   
   <span class="md-ellipsis">
+    
+  
     クイックスタート
+  
+
     
   </span>
+  
   
 
       </a>
@@ -621,9 +731,14 @@
   
   
   <span class="md-ellipsis">
-    リアルタイムエージェントガイド
+    
+  
+    Realtime エージェントガイド
+  
+
     
   </span>
+  
   
 
           <span class="md-nav__icon md-icon"></span>
@@ -634,9 +749,14 @@
   
   
   <span class="md-ellipsis">
-    リアルタイムエージェントガイド
+    
+  
+    Realtime エージェントガイド
+  
+
     
   </span>
+  
   
 
       </a>
@@ -657,27 +777,33 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#_2" class="md-nav__link">
+  <a href="#overview" class="md-nav__link">
     <span class="md-ellipsis">
-      概要
+      
+        概要
+      
     </span>
   </a>
   
 </li>
       
         <li class="md-nav__item">
-  <a href="#_3" class="md-nav__link">
+  <a href="#session-lifecycle" class="md-nav__link">
     <span class="md-ellipsis">
-      セッションのライフサイクル
+      
+        セッションのライフサイクル
+      
     </span>
   </a>
   
 </li>
       
         <li class="md-nav__item">
-  <a href="#_4" class="md-nav__link">
+  <a href="#agent-and-session-configuration" class="md-nav__link">
     <span class="md-ellipsis">
-      エージェントとセッションの設定
+      
+        エージェントとセッションの設定
+      
     </span>
   </a>
   
@@ -685,9 +811,11 @@
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#_5" class="md-nav__link">
+  <a href="#input-transcription-settings" class="md-nav__link">
     <span class="md-ellipsis">
-      入力文字起こし設定
+      
+        入力文字起こし設定
+      
     </span>
   </a>
   
@@ -699,9 +827,11 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#_6" class="md-nav__link">
+  <a href="#inputs-and-outputs" class="md-nav__link">
     <span class="md-ellipsis">
-      入出力
+      
+        入出力
+      
     </span>
   </a>
   
@@ -709,27 +839,33 @@
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#_7" class="md-nav__link">
+  <a href="#text-and-structured-user-messages" class="md-nav__link">
     <span class="md-ellipsis">
-      テキストと構造化ユーザーメッセージ
+      
+        テキストと構造化ユーザーメッセージ
+      
     </span>
   </a>
   
 </li>
         
           <li class="md-nav__item">
-  <a href="#_8" class="md-nav__link">
+  <a href="#audio-input" class="md-nav__link">
     <span class="md-ellipsis">
-      オーディオ入力
+      
+        音声入力
+      
     </span>
   </a>
   
 </li>
         
           <li class="md-nav__item">
-  <a href="#_9" class="md-nav__link">
+  <a href="#manual-response-control" class="md-nav__link">
     <span class="md-ellipsis">
-      手動レスポンス制御
+      
+        手動レスポンス制御
+      
     </span>
   </a>
   
@@ -741,9 +877,11 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#_10" class="md-nav__link">
+  <a href="#events-history-and-interruptions" class="md-nav__link">
     <span class="md-ellipsis">
-      イベント、履歴、中断
+      
+        イベント、履歴、中断
+      
     </span>
   </a>
   
@@ -751,18 +889,22 @@
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#_11" class="md-nav__link">
+  <a href="#usage-accounting" class="md-nav__link">
     <span class="md-ellipsis">
-      使用量の集計
+      
+        使用量の集計
+      
     </span>
   </a>
   
 </li>
         
           <li class="md-nav__item">
-  <a href="#_12" class="md-nav__link">
+  <a href="#interruptions-and-playback-tracking" class="md-nav__link">
     <span class="md-ellipsis">
-      中断と再生トラッキング
+      
+        中断と再生追跡
+      
     </span>
   </a>
   
@@ -774,9 +916,11 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#_13" class="md-nav__link">
+  <a href="#tools-approvals-handoffs-and-guardrails" class="md-nav__link">
     <span class="md-ellipsis">
-      ツール、承認、ハンドオフ、ガードレール
+      
+        ツール、承認、ハンドオフ、ガードレール
+      
     </span>
   </a>
   
@@ -784,36 +928,44 @@
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#_14" class="md-nav__link">
+  <a href="#function-tools" class="md-nav__link">
     <span class="md-ellipsis">
-      関数ツール
+      
+        関数ツール
+      
     </span>
   </a>
   
 </li>
         
           <li class="md-nav__item">
-  <a href="#_15" class="md-nav__link">
+  <a href="#tool-approvals" class="md-nav__link">
     <span class="md-ellipsis">
-      ツール承認
+      
+        ツールの承認
+      
     </span>
   </a>
   
 </li>
         
           <li class="md-nav__item">
-  <a href="#_16" class="md-nav__link">
+  <a href="#handoffs" class="md-nav__link">
     <span class="md-ellipsis">
-      ハンドオフ
+      
+        ハンドオフ
+      
     </span>
   </a>
   
 </li>
         
           <li class="md-nav__item">
-  <a href="#_17" class="md-nav__link">
+  <a href="#guardrails" class="md-nav__link">
     <span class="md-ellipsis">
-      ガードレール
+      
+        ガードレール
+      
     </span>
   </a>
   
@@ -825,27 +977,33 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#sip" class="md-nav__link">
+  <a href="#sip-and-telephony" class="md-nav__link">
     <span class="md-ellipsis">
-      SIP と電話通信
+      
+        SIP とテレフォニー
+      
     </span>
   </a>
   
 </li>
       
         <li class="md-nav__item">
-  <a href="#_18" class="md-nav__link">
+  <a href="#low-level-access-and-custom-endpoints" class="md-nav__link">
     <span class="md-ellipsis">
-      低レベルアクセスとカスタムエンドポイント
+      
+        低レベルアクセスとカスタムエンドポイント
+      
     </span>
   </a>
   
 </li>
       
         <li class="md-nav__item">
-  <a href="#_19" class="md-nav__link">
+  <a href="#further-reading" class="md-nav__link">
     <span class="md-ellipsis">
-      関連資料
+      
+        関連情報
+      
     </span>
   </a>
   
@@ -893,9 +1051,14 @@
   
   
   <span class="md-ellipsis">
+    
+  
     音声エージェント
+  
+
     
   </span>
+  
   
 
             <span class="md-nav__icon md-icon"></span>
@@ -904,7 +1067,11 @@
         <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_4_label" aria-expanded="false">
           <label class="md-nav__title" for="__nav_4_4">
             <span class="md-nav__icon md-icon"></span>
-            音声エージェント
+            
+  
+    音声エージェント
+  
+
           </label>
           <ul class="md-nav__list" data-md-scrollfix>
             
@@ -920,9 +1087,14 @@
   
   
   <span class="md-ellipsis">
+    
+  
     クイックスタート
+  
+
     
   </span>
+  
   
 
       </a>
@@ -943,9 +1115,14 @@
   
   
   <span class="md-ellipsis">
+    
+  
     パイプラインとワークフロー
+  
+
     
   </span>
+  
   
 
       </a>
@@ -966,9 +1143,14 @@
   
   
   <span class="md-ellipsis">
+    
+  
     トレーシング
+  
+
     
   </span>
+  
   
 
       </a>
@@ -997,9 +1179,14 @@
   
   
   <span class="md-ellipsis">
+    
+  
     モデル
+  
+
     
   </span>
+  
   
 
       </a>
@@ -1020,9 +1207,14 @@
   
   
   <span class="md-ellipsis">
+    
+  
     ツール
+  
+
     
   </span>
+  
   
 
       </a>
@@ -1043,9 +1235,14 @@
   
   
   <span class="md-ellipsis">
+    
+  
     ガードレール
+  
+
     
   </span>
+  
   
 
       </a>
@@ -1066,9 +1263,14 @@
   
   
   <span class="md-ellipsis">
+    
+  
     エージェントの実行
+  
+
     
   </span>
+  
   
 
       </a>
@@ -1089,9 +1291,14 @@
   
   
   <span class="md-ellipsis">
+    
+  
     ストリーミング
+  
+
     
   </span>
+  
   
 
       </a>
@@ -1112,9 +1319,14 @@
   
   
   <span class="md-ellipsis">
+    
+  
     エージェントオーケストレーション
+  
+
     
   </span>
+  
   
 
       </a>
@@ -1135,9 +1347,14 @@
   
   
   <span class="md-ellipsis">
+    
+  
     ハンドオフ
+  
+
     
   </span>
+  
   
 
       </a>
@@ -1158,9 +1375,14 @@
   
   
   <span class="md-ellipsis">
+    
+  
     実行結果
+  
+
     
   </span>
+  
   
 
       </a>
@@ -1181,9 +1403,14 @@
   
   
   <span class="md-ellipsis">
-    ヒューマンインザループ
+    
+  
+    ヒューマン・イン・ザ・ループ
+  
+
     
   </span>
+  
   
 
       </a>
@@ -1217,9 +1444,14 @@
   
   
   <span class="md-ellipsis">
+    
+  
     セッション
+  
+
     
   </span>
+  
   
 
             <span class="md-nav__icon md-icon"></span>
@@ -1228,7 +1460,11 @@
         <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_14_label" aria-expanded="false">
           <label class="md-nav__title" for="__nav_4_14">
             <span class="md-nav__icon md-icon"></span>
-            セッション
+            
+  
+    セッション
+  
+
           </label>
           <ul class="md-nav__list" data-md-scrollfix>
             
@@ -1244,9 +1480,14 @@
   
   
   <span class="md-ellipsis">
+    
+  
     セッション
+  
+
     
   </span>
+  
   
 
       </a>
@@ -1267,9 +1508,14 @@
   
   
   <span class="md-ellipsis">
+    
+  
     SQLAlchemy セッション
+  
+
     
   </span>
+  
   
 
       </a>
@@ -1290,9 +1536,14 @@
   
   
   <span class="md-ellipsis">
+    
+  
     高度な SQLite セッション
+  
+
     
   </span>
+  
   
 
       </a>
@@ -1313,9 +1564,14 @@
   
   
   <span class="md-ellipsis">
+    
+  
     暗号化セッション
+  
+
     
   </span>
+  
   
 
       </a>
@@ -1344,9 +1600,14 @@
   
   
   <span class="md-ellipsis">
+    
+  
     コンテキスト管理
+  
+
     
   </span>
+  
   
 
       </a>
@@ -1367,9 +1628,14 @@
   
   
   <span class="md-ellipsis">
+    
+  
     使用量
+  
+
     
   </span>
+  
   
 
       </a>
@@ -1390,9 +1656,14 @@
   
   
   <span class="md-ellipsis">
+    
+  
     Model context protocol (MCP)
+  
+
     
   </span>
+  
   
 
       </a>
@@ -1413,9 +1684,14 @@
   
   
   <span class="md-ellipsis">
+    
+  
     トレーシング
+  
+
     
   </span>
+  
   
 
       </a>
@@ -1436,9 +1712,14 @@
   
   
   <span class="md-ellipsis">
+    
+  
     テスト
+  
+
     
   </span>
+  
   
 
       </a>
@@ -1459,9 +1740,14 @@
   
   
   <span class="md-ellipsis">
+    
+  
     エージェントの可視化
+  
+
     
   </span>
+  
   
 
       </a>
@@ -1482,32 +1768,14 @@
   
   
   <span class="md-ellipsis">
+    
+  
     REPL ユーティリティ
+  
+
     
   </span>
   
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../examples/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    コード例
-    
-  </span>
   
 
       </a>
@@ -1528,9 +1796,14 @@
   
   
   <span class="md-ellipsis">
+    
+  
     リリースプロセス／変更履歴
+  
+
     
   </span>
+  
   
 
       </a>
@@ -1573,27 +1846,33 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#_2" class="md-nav__link">
+  <a href="#overview" class="md-nav__link">
     <span class="md-ellipsis">
-      概要
+      
+        概要
+      
     </span>
   </a>
   
 </li>
       
         <li class="md-nav__item">
-  <a href="#_3" class="md-nav__link">
+  <a href="#session-lifecycle" class="md-nav__link">
     <span class="md-ellipsis">
-      セッションのライフサイクル
+      
+        セッションのライフサイクル
+      
     </span>
   </a>
   
 </li>
       
         <li class="md-nav__item">
-  <a href="#_4" class="md-nav__link">
+  <a href="#agent-and-session-configuration" class="md-nav__link">
     <span class="md-ellipsis">
-      エージェントとセッションの設定
+      
+        エージェントとセッションの設定
+      
     </span>
   </a>
   
@@ -1601,9 +1880,11 @@
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#_5" class="md-nav__link">
+  <a href="#input-transcription-settings" class="md-nav__link">
     <span class="md-ellipsis">
-      入力文字起こし設定
+      
+        入力文字起こし設定
+      
     </span>
   </a>
   
@@ -1615,9 +1896,11 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#_6" class="md-nav__link">
+  <a href="#inputs-and-outputs" class="md-nav__link">
     <span class="md-ellipsis">
-      入出力
+      
+        入出力
+      
     </span>
   </a>
   
@@ -1625,27 +1908,33 @@
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#_7" class="md-nav__link">
+  <a href="#text-and-structured-user-messages" class="md-nav__link">
     <span class="md-ellipsis">
-      テキストと構造化ユーザーメッセージ
+      
+        テキストと構造化ユーザーメッセージ
+      
     </span>
   </a>
   
 </li>
         
           <li class="md-nav__item">
-  <a href="#_8" class="md-nav__link">
+  <a href="#audio-input" class="md-nav__link">
     <span class="md-ellipsis">
-      オーディオ入力
+      
+        音声入力
+      
     </span>
   </a>
   
 </li>
         
           <li class="md-nav__item">
-  <a href="#_9" class="md-nav__link">
+  <a href="#manual-response-control" class="md-nav__link">
     <span class="md-ellipsis">
-      手動レスポンス制御
+      
+        手動レスポンス制御
+      
     </span>
   </a>
   
@@ -1657,9 +1946,11 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#_10" class="md-nav__link">
+  <a href="#events-history-and-interruptions" class="md-nav__link">
     <span class="md-ellipsis">
-      イベント、履歴、中断
+      
+        イベント、履歴、中断
+      
     </span>
   </a>
   
@@ -1667,18 +1958,22 @@
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#_11" class="md-nav__link">
+  <a href="#usage-accounting" class="md-nav__link">
     <span class="md-ellipsis">
-      使用量の集計
+      
+        使用量の集計
+      
     </span>
   </a>
   
 </li>
         
           <li class="md-nav__item">
-  <a href="#_12" class="md-nav__link">
+  <a href="#interruptions-and-playback-tracking" class="md-nav__link">
     <span class="md-ellipsis">
-      中断と再生トラッキング
+      
+        中断と再生追跡
+      
     </span>
   </a>
   
@@ -1690,9 +1985,11 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#_13" class="md-nav__link">
+  <a href="#tools-approvals-handoffs-and-guardrails" class="md-nav__link">
     <span class="md-ellipsis">
-      ツール、承認、ハンドオフ、ガードレール
+      
+        ツール、承認、ハンドオフ、ガードレール
+      
     </span>
   </a>
   
@@ -1700,36 +1997,44 @@
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#_14" class="md-nav__link">
+  <a href="#function-tools" class="md-nav__link">
     <span class="md-ellipsis">
-      関数ツール
+      
+        関数ツール
+      
     </span>
   </a>
   
 </li>
         
           <li class="md-nav__item">
-  <a href="#_15" class="md-nav__link">
+  <a href="#tool-approvals" class="md-nav__link">
     <span class="md-ellipsis">
-      ツール承認
+      
+        ツールの承認
+      
     </span>
   </a>
   
 </li>
         
           <li class="md-nav__item">
-  <a href="#_16" class="md-nav__link">
+  <a href="#handoffs" class="md-nav__link">
     <span class="md-ellipsis">
-      ハンドオフ
+      
+        ハンドオフ
+      
     </span>
   </a>
   
 </li>
         
           <li class="md-nav__item">
-  <a href="#_17" class="md-nav__link">
+  <a href="#guardrails" class="md-nav__link">
     <span class="md-ellipsis">
-      ガードレール
+      
+        ガードレール
+      
     </span>
   </a>
   
@@ -1741,27 +2046,33 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#sip" class="md-nav__link">
+  <a href="#sip-and-telephony" class="md-nav__link">
     <span class="md-ellipsis">
-      SIP と電話通信
+      
+        SIP とテレフォニー
+      
     </span>
   </a>
   
 </li>
       
         <li class="md-nav__item">
-  <a href="#_18" class="md-nav__link">
+  <a href="#low-level-access-and-custom-endpoints" class="md-nav__link">
     <span class="md-ellipsis">
-      低レベルアクセスとカスタムエンドポイント
+      
+        低レベルアクセスとカスタムエンドポイント
+      
     </span>
   </a>
   
 </li>
       
         <li class="md-nav__item">
-  <a href="#_19" class="md-nav__link">
+  <a href="#further-reading" class="md-nav__link">
     <span class="md-ellipsis">
-      関連資料
+      
+        関連情報
+      
     </span>
   </a>
   
@@ -1777,6 +2088,73 @@
           
           
             <div class="md-content" data-md-component="content">
+              
+                
+
+
+
+  
+
+
+  <nav class="md-path" aria-label="ナビゲーション" >
+    <ol class="md-path__list">
+      
+        
+  
+  
+    <li class="md-path__item">
+      <a href="../../" class="md-path__link">
+        
+  <span class="md-ellipsis">
+    はじめに
+  </span>
+
+      </a>
+    </li>
+  
+
+      
+      
+        
+  
+  
+    
+    
+      <li class="md-path__item">
+        <a href="../../agents/" class="md-path__link">
+          
+  <span class="md-ellipsis">
+    ドキュメント
+  </span>
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+    
+    
+      <li class="md-path__item">
+        <a href="../quickstart/" class="md-path__link">
+          
+  <span class="md-ellipsis">
+    リアルタイムエージェント
+  </span>
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ol>
+  </nav>
+
+              
               <article class="md-content__inner md-typeset">
                 
                   
@@ -1786,42 +2164,55 @@
   
 
 
-<h1 id="_1">リアルタイムエージェントガイド</h1>
-<p>このガイドでは、OpenAI Agents SDK のリアルタイムレイヤーが OpenAI Realtime API にどのように対応するか、および Python SDK が追加する動作について説明します。</p>
+<h1 id="realtime">Realtime エージェントガイド</h1>
+<p>このガイドでは、OpenAI Agents SDK の Realtime レイヤーと OpenAI Realtime API の対応関係、および Python SDK が追加する動作について説明します。</p>
 <div class="admonition note">
 <p class="admonition-title">はじめに</p>
-<p>デフォルトの Python 利用手順については、まず<a href="../quickstart/">クイックスタート</a>をお読みください。アプリでサーバー側 WebSocket と SIP のどちらを使用すべきか検討している場合は、<a href="../transport/">リアルタイムトランスポート</a>をお読みください。ブラウザーの WebRTC トランスポートは Python SDK に含まれていません。</p>
+<p>デフォルトの Python の利用方法については、まず <a href="../quickstart/">クイックスタート</a>を参照してください。アプリでサーバーサイド WebSocket と SIP のどちらを使用すべきか検討している場合は、<a href="../transport/">Realtime トランスポート</a>を参照してください。ブラウザーの WebRTC トランスポートは Python SDK に含まれていません。</p>
 </div>
-<h2 id="_2">概要</h2>
-<p>リアルタイムエージェントは Realtime API への長時間接続を維持するため、モデルはテキストと音声を逐次処理し、音声出力をストリーミングし、ツールを呼び出し、ターンごとに新しいリクエストを開始し直すことなく中断を処理できます。</p>
+<h2 id="overview">概要</h2>
+<p>Realtime エージェントは Realtime API への長時間接続を維持するため、モデルはテキストと音声を増分処理し、音声出力をストリーミングし、ツールを呼び出し、ターンごとに新しいリクエストを開始し直すことなく中断を処理できます。</p>
 <p>SDK の主なコンポーネントは次のとおりです。</p>
 <ul>
-<li><strong>RealtimeAgent</strong>: 1 つのリアルタイム専門エージェントに対する指示、ツール、出力ガードレール、ハンドオフ</li>
-<li><strong>RealtimeRunner</strong>: 開始エージェントをリアルタイムトランスポートに接続するセッションファクトリー</li>
+<li><strong>RealtimeAgent</strong>: 1 つの Realtime スペシャリスト向けの指示、ツール、出力ガードレール、ハンドオフ</li>
+<li><strong>RealtimeRunner</strong>: 開始エージェントを Realtime トランスポートに接続するセッションファクトリー</li>
 <li><strong>RealtimeSession</strong>: 入力の送信、イベントの受信、履歴の追跡、ツールの実行を行うライブセッション</li>
-<li><strong>RealtimeModel</strong>: トランスポートの抽象化。デフォルトは OpenAI のサーバー側 WebSocket 実装です。</li>
+<li><strong>RealtimeModel</strong>: トランスポートの抽象化。デフォルトは OpenAI のサーバーサイド WebSocket 実装です。</li>
 </ul>
-<h2 id="_3">セッションのライフサイクル</h2>
-<p>一般的なリアルタイムセッションの流れは次のとおりです。</p>
+<h2 id="session-lifecycle">セッションのライフサイクル</h2>
+<p>一般的な Realtime セッションは次のようになります。</p>
 <ol>
 <li>1 つ以上の <code>RealtimeAgent</code> を作成します。</li>
 <li>開始エージェントを指定して <code>RealtimeRunner</code> を作成します。</li>
-<li><code>await runner.run()</code> を呼び出し、<code>RealtimeSession</code> を取得します。</li>
-<li><code>async with session:</code> または <code>await session.enter()</code> を使用してセッションに入ります。</li>
-<li><code>send_message()</code> または <code>send_audio()</code> を使用してユーザー入力を送信します。</li>
+<li><code>await runner.run()</code> を呼び出して <code>RealtimeSession</code> を取得します。</li>
+<li><code>async with session:</code> または <code>await session.enter()</code> でセッションに入ります。</li>
+<li><code>send_message()</code> または <code>send_audio()</code> でユーザー入力を送信します。</li>
 <li>会話が終了するまでセッションイベントを反復処理します。</li>
 </ol>
 <p>テキストのみの実行とは異なり、<code>runner.run()</code> は最終的な実行結果をすぐには生成しません。代わりに、ローカル履歴、バックグラウンドでのツール実行、ガードレールの状態、アクティブなエージェント設定をトランスポートレイヤーと同期し続けるライブセッションオブジェクトを返します。</p>
-<p>デフォルトでは、<code>RealtimeRunner</code> は <code>OpenAIRealtimeWebSocketModel</code> を使用するため、デフォルトの Python 利用手順では Realtime API へのサーバー側 WebSocket 接続が使用されます。別の <code>RealtimeModel</code> を渡した場合も、接続メカニズムは変更できますが、同じセッションライフサイクルとエージェント機能が適用されます。</p>
-<h2 id="_4">エージェントとセッションの設定</h2>
+<p>デフォルトでは、<code>RealtimeRunner</code> は <code>OpenAIRealtimeWebSocketModel</code> を使用するため、デフォルトの Python の利用方法では Realtime API へのサーバーサイド WebSocket 接続になります。別の <code>RealtimeModel</code> を渡しても、接続の仕組みは変更できますが、同じセッションライフサイクルとエージェント機能が引き続き適用されます。</p>
+<p>Realtime API サーバーがデフォルトの WebSocket 接続を正常に閉じると、モデルトランスポートは <code>disconnected</code> の <a class="autorefs autorefs-internal" title="RealtimeModelConnectionStatusEvent
+
+
+  
+      dataclass
+  " href="../../../ref/realtime/model_events/#agents.realtime.model_events.RealtimeModelConnectionStatusEvent"><code>RealtimeModelConnectionStatusEvent</code></a> を発行し、続いて <a class="autorefs autorefs-internal" title="RealtimeModelEndOfStreamEvent
+
+
+  
+      dataclass
+  " href="../../../ref/realtime/model_events/#agents.realtime.model_events.RealtimeModelEndOfStreamEvent"><code>RealtimeModelEndOfStreamEvent</code></a> を発行します。<code>RealtimeSession</code> は両方を <code>raw_model_event</code> 内で転送し、すでにキューに入っているイベントを処理してから、例外を発生させずに非同期反復を終了します。呼び出し元が開始した <code>session.close()</code> では、これらのサーバー切断イベントは生成されません。予期しない WebSocket 障害は、正常なサーバー切断として反復を終了するのではなく、引き続きセッションの例外処理経路を通ります。</p>
+<h2 id="agent-and-session-configuration">エージェントとセッションの設定</h2>
 <p><code>RealtimeAgent</code> は、通常の <code>Agent</code> 型よりも意図的に対象範囲が限定されています。</p>
 <ul>
-<li>モデルはエージェントごとではなく、セッションレベルで選択します。</li>
+<li>モデルの選択はエージェント単位ではなく、セッションレベルで設定します。</li>
 <li>structured outputs はサポートされていません。</li>
-<li>音声は設定できますが、セッションが音声を一度生成した後は変更できません。</li>
-<li>指示、関数ツール、ハンドオフ、フック、出力ガードレールはすべて引き続き使用できます。</li>
+<li>音声は設定できますが、セッションが音声を生成した後は変更できません。</li>
+<li>Realtime エージェントは、指示、関数ツール、ハンドオフ、出力ガードレールをサポートします。</li>
+<li><code>RealtimeSession</code> は、<code>RealtimeAgent</code> に渡したライフサイクルフックを呼び出しません。<code>RealtimeRunner</code> は実行フックを受け付けません。</li>
 </ul>
-<p><code>RealtimeSessionModelSettings</code> は、新しいネストされた <code>audio</code> 設定と、従来のフラットなエイリアスの両方をサポートします。新しいコードではネスト形式を推奨します。また、新しいリアルタイムエージェントには <code>gpt-realtime-2.1</code> を使用してください。</p>
+<p>モデルのレスポンス、ツール呼び出し、ハンドオフを監視するには、<a href="#events-history-and-interruptions">セッションイベント</a>を反復処理します。関数ツールを実行できるかどうかを判断するには、<a href="#tool-approvals">ツールの承認</a>を使用します。<code>tool_start</code> イベントによって実行が一時停止することはありません。</p>
+<p><code>RealtimeSessionModelSettings</code> は、新しいネスト形式の <code>audio</code> 設定と、従来のフラットなエイリアスの両方をサポートします。新しいコードではネスト形式を使用し、新しい Realtime エージェントでは <code>gpt-realtime-2.1</code> から始めることを推奨します。</p>
 <div class="language-python highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="n">runner</span> <span class="o">=</span> <span class="n">RealtimeRunner</span><span class="p">(</span>
 </span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>    <span class="n">starting_agent</span><span class="o">=</span><span class="n">agent</span><span class="p">,</span>
 </span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>    <span class="n">config</span><span class="o">=</span><span class="p">{</span>
@@ -1840,7 +2231,7 @@
 </span><span id="__span-0-16"><a id="__codelineno-0-16" name="__codelineno-0-16" href="#__codelineno-0-16"></a>    <span class="p">},</span>
 </span><span id="__span-0-17"><a id="__codelineno-0-17" name="__codelineno-0-17" href="#__codelineno-0-17"></a><span class="p">)</span>
 </span></code></pre></div>
-<p>便利なセッションレベルの設定には、次のものがあります。</p>
+<p>便利なセッションレベルの設定は次のとおりです。</p>
 <ul>
 <li><code>audio.input.format</code>、<code>audio.output.format</code></li>
 <li><code>audio.input.transcription</code></li>
@@ -1849,10 +2240,9 @@
 <li><code>audio.output.voice</code>、<code>audio.output.speed</code></li>
 <li><code>output_modalities</code></li>
 <li><code>tool_choice</code></li>
-<li><code>prompt</code></li>
 <li><code>tracing</code></li>
 </ul>
-<p><code>RealtimeRunner(config=...)</code> の便利な実行レベル設定には、次のものがあります。</p>
+<p><code>RealtimeRunner(config=...)</code> で利用できる便利な実行レベルの設定は次のとおりです。</p>
 <ul>
 <li><code>async_tool_calls</code></li>
 <li><code>output_guardrails</code></li>
@@ -1860,9 +2250,9 @@
 <li><code>tool_error_formatter</code></li>
 <li><code>tracing_disabled</code></li>
 </ul>
-<p>型付きインターフェースの全体については、<a class="autorefs autorefs-internal" href="../../../ref/realtime/config/#agents.realtime.config.RealtimeRunConfig"><code>RealtimeRunConfig</code></a> および <a class="autorefs autorefs-internal" href="../../../ref/realtime/config/#agents.realtime.config.RealtimeSessionModelSettings"><code>RealtimeSessionModelSettings</code></a> を参照してください。</p>
-<h3 id="_5">入力文字起こし設定</h3>
-<p>入力文字起こしは <code>audio.input.transcription</code> で設定します。低レイテンシーの逐次文字起こしには <code>gpt-live-transcribe</code> を使用します。音声ターンの確定後に文字起こしを開始する必要がある場合、またはアプリケーションで検出言語の出力が必要な場合は、WebSocket 経由で <code>gpt-transcribe</code> を使用します。Agents SDK は、モデル固有の GA 文字起こし設定をネストされたセッション設定で転送します。</p>
+<p>型付けされたすべての設定項目については、<a class="autorefs autorefs-internal" href="../../../ref/realtime/config/#agents.realtime.config.RealtimeRunConfig"><code>RealtimeRunConfig</code></a> および <a class="autorefs autorefs-internal" href="../../../ref/realtime/config/#agents.realtime.config.RealtimeSessionModelSettings"><code>RealtimeSessionModelSettings</code></a> を参照してください。</p>
+<h3 id="input-transcription-settings">入力文字起こし設定</h3>
+<p>入力文字起こしは <code>audio.input.transcription</code> で設定します。低レイテンシーの増分文字起こしには <code>gpt-live-transcribe</code> を使用します。音声ターンのコミット後に文字起こしを開始する場合や、アプリケーションで検出言語の出力が必要な場合は、WebSocket 経由で <code>gpt-transcribe</code> を使用します。Agents SDK は、モデル固有の GA 文字起こし設定をネストされたセッション設定で転送します。</p>
 <div class="language-python highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="n">runner</span> <span class="o">=</span> <span class="n">RealtimeRunner</span><span class="p">(</span>
 </span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a>    <span class="n">starting_agent</span><span class="o">=</span><span class="n">agent</span><span class="p">,</span>
 </span><span id="__span-1-3"><a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a>    <span class="n">config</span><span class="o">=</span><span class="p">{</span>
@@ -1882,8 +2272,8 @@
 </span><span id="__span-1-17"><a id="__codelineno-1-17" name="__codelineno-1-17" href="#__codelineno-1-17"></a>    <span class="p">},</span>
 </span><span id="__span-1-18"><a id="__codelineno-1-18" name="__codelineno-1-18" href="#__codelineno-1-18"></a><span class="p">)</span>
 </span></code></pre></div>
-<p><code>gpt-live-transcribe</code> では、<code>prompt</code> に自由形式の録音コンテキストを指定し、<code>keywords</code> に音声内に出現する可能性がある用語をリテラルで列挙し、<code>languages</code> に想定される入力言語を列挙します。このモデルでは、単数形の <code>language</code> ではなく複数形の <code>languages</code> を使用します。両方のフィールドを送信しないでください。</p>
-<p>この SDK が固定しているバージョンの OpenAI クライアントでは、<code>delay</code> は <code>gpt-realtime-whisper</code> との組み合わせでのみサポートされます。このモデルのレイテンシーと精度のトレードオフは、次のように設定します。</p>
+<p><code>gpt-live-transcribe</code> では、<code>prompt</code> で自由形式の録音コンテキストを指定し、<code>keywords</code> で音声内に現れる可能性があるリテラル用語を列挙し、<code>languages</code> で想定される入力言語を列挙します。このモデルでは、単数形の <code>language</code> ではなく複数形の <code>languages</code> を使用します。両方のフィールドを送信しないでください。</p>
+<p>この SDK で固定されている OpenAI クライアントのバージョンでは、<code>delay</code> は <code>gpt-realtime-whisper</code> との組み合わせでのみサポートされます。このモデルにおけるレイテンシーと精度のトレードオフは、次のように設定します。</p>
 <div class="language-python highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="n">runner</span> <span class="o">=</span> <span class="n">RealtimeRunner</span><span class="p">(</span>
 </span><span id="__span-2-2"><a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a>    <span class="n">starting_agent</span><span class="o">=</span><span class="n">agent</span><span class="p">,</span>
 </span><span id="__span-2-3"><a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a>    <span class="n">config</span><span class="o">=</span><span class="p">{</span>
@@ -1901,12 +2291,12 @@
 </span><span id="__span-2-15"><a id="__codelineno-2-15" name="__codelineno-2-15" href="#__codelineno-2-15"></a>    <span class="p">},</span>
 </span><span id="__span-2-16"><a id="__codelineno-2-16" name="__codelineno-2-16" href="#__codelineno-2-16"></a><span class="p">)</span>
 </span></code></pre></div>
-<p><code>delay</code> 設定には、<code>minimal</code>、<code>low</code>、<code>medium</code>、<code>high</code>、または <code>xhigh</code> を指定できます。値が低いほど部分テキストが早く生成される可能性があり、値が高いほど文字起こしモデルに多くの音声コンテキストが提供され、認識精度が向上する可能性があります。各レベルの処理時間が一定であると想定せず、実際のユースケースを代表する音声でベンチマークしてください。</p>
-<p>WebSocket 経由の Realtime セッションで <code>gpt-transcribe</code> を使用するのは、確定済みの音声ターンの後に文字起こしを開始する必要がある場合、またはアプリケーションで検出言語の出力が必要な場合に限ります。モデルは、以前に文字起こしされたターンをコンテキストとして自動的に使用します。<code>gpt-transcribe</code> 完了イベントは、<code>languages</code> 出力フィールドで検出言語を報告します。この出力フィールドは、上記の想定言語入力である <code>gpt-live-transcribe</code> とは異なります。</p>
-<p><code>audio.input.turn_detection</code> を <code>None</code> に設定すると、自動ターン検出が無効になります。その場合、アプリケーションは音声ターンを確定し、<a href="#manual-response-control">手動レスポンス制御</a>の説明に従ってレスポンスの作成を制御する必要があります。モデルの動作、検証ルール、レイテンシーに関するガイダンスについては、OpenAI API の<a href="https://developers.openai.com/api/docs/guides/realtime-transcription">リアルタイム文字起こしガイド</a>を参照してください。</p>
-<h2 id="_6">入出力</h2>
-<h3 id="_7">テキストと構造化ユーザーメッセージ</h3>
-<p>プレーンテキストまたは構造化されたリアルタイムメッセージには、<a class="autorefs autorefs-internal" title="send_message
+<p><code>delay</code> 設定には、<code>minimal</code>、<code>low</code>、<code>medium</code>、<code>high</code>、または <code>xhigh</code> を指定できます。値を小さくすると部分的なテキストが早く生成される可能性があり、値を大きくすると文字起こしモデルにより多くの音声コンテキストが与えられ、認識精度が向上する可能性があります。各レベルのタイミングを固定的に想定するのではなく、代表的な音声でベンチマークしてください。</p>
+<p>WebSocket 経由の Realtime セッションで <code>gpt-transcribe</code> を使用するのは、コミット済みの音声ターンの後に文字起こしを開始する場合、またはアプリケーションで検出言語の出力が必要な場合に限ります。モデルは、それ以前に文字起こしされたターンをコンテキストとして自動的に使用します。<code>gpt-transcribe</code> 完了イベントでは、検出された言語が <code>languages</code> 出力フィールドで報告されます。この出力フィールドは、上記の想定言語入力である <code>gpt-live-transcribe</code> とは異なります。</p>
+<p><code>audio.input.turn_detection</code> を <code>None</code> に設定すると、自動ターン検出が無効になります。その場合、アプリケーションは<a href="#manual-response-control">手動レスポンス制御</a>で説明するように、音声ターンをコミットしてレスポンスの作成を制御する必要があります。モデルの動作、検証ルール、レイテンシーに関するガイダンスについては、OpenAI API の <a href="https://developers.openai.com/api/docs/guides/realtime-transcription">Realtime 文字起こしガイド</a>を参照してください。</p>
+<h2 id="inputs-and-outputs">入出力</h2>
+<h3 id="text-and-structured-user-messages">テキストと構造化ユーザーメッセージ</h3>
+<p>プレーンテキストまたは構造化された Realtime メッセージには、<a class="autorefs autorefs-internal" title="send_message
 
 
   
@@ -1926,9 +2316,9 @@
 </span><span id="__span-3-12"><a id="__codelineno-3-12" name="__codelineno-3-12" href="#__codelineno-3-12"></a><span class="p">}</span>
 </span><span id="__span-3-13"><a id="__codelineno-3-13" name="__codelineno-3-13" href="#__codelineno-3-13"></a><span class="k">await</span> <span class="n">session</span><span class="o">.</span><span class="n">send_message</span><span class="p">(</span><span class="n">message</span><span class="p">)</span>
 </span></code></pre></div>
-<p>構造化メッセージは、リアルタイム会話に画像入力を含めるための主な方法です。<a href="https://github.com/openai/openai-agents-python/tree/main/examples/realtime/app/server.py"><code>examples/realtime/app/server.py</code></a> の Web デモ例では、この方法で <code>input_image</code> メッセージを転送します。</p>
-<h3 id="_8">オーディオ入力</h3>
-<p>raw オーディオバイトをストリーミングするには、<a class="autorefs autorefs-internal" title="send_audio
+<p>構造化メッセージは、Realtime の会話に画像入力を含めるための主な方法です。<a href="https://github.com/openai/openai-agents-python/tree/main/examples/realtime/app/server.py"><code>examples/realtime/app/server.py</code></a> の Web デモ例では、この方法で <code>input_image</code> メッセージを転送します。</p>
+<h3 id="audio-input">音声入力</h3>
+<p>raw 音声バイトをストリーミングするには、<a class="autorefs autorefs-internal" title="send_audio
 
 
   
@@ -1936,14 +2326,14 @@
   " href="../../../ref/realtime/session/#agents.realtime.session.RealtimeSession.send_audio"><code>session.send_audio()</code></a> を使用します。</p>
 <div class="language-python highlight"><pre><span></span><code><span id="__span-4-1"><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a><span class="k">await</span> <span class="n">session</span><span class="o">.</span><span class="n">send_audio</span><span class="p">(</span><span class="n">audio_bytes</span><span class="p">)</span>
 </span></code></pre></div>
-<p>サーバー側のターン検出が無効になっている場合は、ターンの境界を指定する必要があります。高レベルの便利な方法は次のとおりです。</p>
+<p>サーバーサイドのターン検出が無効な場合、ターンの境界を指定するのはアプリケーション側の責任です。高レベルの便利な方法は次のとおりです。</p>
 <div class="language-python highlight"><pre><span></span><code><span id="__span-5-1"><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a><span class="k">await</span> <span class="n">session</span><span class="o">.</span><span class="n">send_audio</span><span class="p">(</span><span class="n">audio_bytes</span><span class="p">,</span> <span class="n">commit</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
 </span></code></pre></div>
-<p>より低レベルの制御が必要な場合は、基盤となるモデルトランスポートを介して <code>input_audio_buffer.commit</code> などの Realtime API クライアントイベントを直接送信することもできます。</p>
-<h3 id="_9">手動レスポンス制御</h3>
-<p><code>session.send_message()</code> は、高レベルの経路を使用してユーザー入力を送信し、レスポンスを開始します。一部の設定では、raw オーディオのバッファリングによって同じ処理が自動的に行われるとは<strong>限りません</strong>。</p>
-<p>Realtime API レベルでの手動ターン制御では、<code>turn_detection</code> を <code>null</code> に設定する <code>session.update</code> イベントを送信してから、<code>input_audio_buffer.commit</code> と <code>response.create</code> を自身で送信します。</p>
-<p>ターンを手動で管理する場合は、モデルトランスポートを介して raw クライアントイベントを送信できます。</p>
+<p>より低レベルの制御が必要な場合は、<code>input_audio_buffer.commit</code> などの Realtime API クライアントイベントを、基盤となるモデルトランスポート経由で直接送信することもできます。</p>
+<h3 id="manual-response-control">手動レスポンス制御</h3>
+<p><code>session.send_message()</code> は、高レベルの経路を使用してユーザー入力を送信し、レスポンスを開始します。一部の設定では、raw 音声のバッファリングだけでは、同じ処理が自動的に行われる<strong>わけではありません</strong>。</p>
+<p>Realtime API レベルで手動ターン制御を行うには、<code>turn_detection</code> を <code>null</code> に設定する <code>session.update</code> イベントを送信してから、<code>input_audio_buffer.commit</code> と <code>response.create</code> を自身で送信します。</p>
+<p>ターンを手動で管理する場合は、モデルトランスポート経由で raw クライアントイベントを送信できます。</p>
 <div class="language-python highlight"><pre><span></span><code><span id="__span-6-1"><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a><span class="kn">from</span><span class="w"> </span><span class="nn">agents.realtime.model_inputs</span><span class="w"> </span><span class="kn">import</span> <span class="n">RealtimeModelSendRawMessage</span>
 </span><span id="__span-6-2"><a id="__codelineno-6-2" name="__codelineno-6-2" href="#__codelineno-6-2"></a>
 </span><span id="__span-6-3"><a id="__codelineno-6-3" name="__codelineno-6-3" href="#__codelineno-6-3"></a><span class="k">await</span> <span class="n">session</span><span class="o">.</span><span class="n">model</span><span class="o">.</span><span class="n">send_event</span><span class="p">(</span>
@@ -1956,14 +2346,14 @@
 </span></code></pre></div>
 <p>このパターンは、次の場合に役立ちます。</p>
 <ul>
-<li><code>turn_detection</code> が無効で、モデルが応答するタイミングを決定したい場合</li>
-<li>レスポンスを開始する前にユーザー入力を検査または制限したい場合</li>
+<li><code>turn_detection</code> が無効で、モデルが応答するタイミングを制御する場合</li>
+<li>レスポンスを開始する前にユーザー入力を確認または制限する場合</li>
 <li>帯域外レスポンスにカスタムプロンプトが必要な場合</li>
 </ul>
-<p><a href="https://github.com/openai/openai-agents-python/tree/main/examples/realtime/twilio_sip/server.py"><code>examples/realtime/twilio_sip/server.py</code></a> の SIP コード例では、raw <code>response.create</code> を使用して最初の挨拶を強制しています。</p>
-<h2 id="_10">イベント、履歴、中断</h2>
-<p><code>RealtimeSession</code> は高レベルの SDK イベントを発行しつつ、必要に応じて raw モデルイベントも転送します。</p>
-<p>重要なセッションイベントには、次のものがあります。</p>
+<p><a href="https://github.com/openai/openai-agents-python/tree/main/examples/realtime/twilio_sip/server.py"><code>examples/realtime/twilio_sip/server.py</code></a> の SIP コード例では、開始時の挨拶を強制するために raw <code>response.create</code> を使用しています。</p>
+<h2 id="events-history-and-interruptions">イベント、履歴、中断</h2>
+<p><code>RealtimeSession</code> は高レベルの SDK イベントを発行し、必要な場合には raw モデルイベントも引き続き転送します。</p>
+<p>特に重要なセッションイベントは次のとおりです。</p>
 <ul>
 <li><code>audio</code>、<code>audio_end</code>、<code>audio_interrupted</code></li>
 <li><code>agent_start</code>、<code>agent_end</code></li>
@@ -1975,43 +2365,43 @@
 <li><code>error</code></li>
 <li><code>raw_model_event</code></li>
 </ul>
-<p>UI の状態に最も役立つイベントは、通常 <code>history_added</code> と <code>history_updated</code> です。これらは、ユーザーメッセージ、アシスタントメッセージ、ツール呼び出しなど、セッションのローカル履歴を <code>RealtimeItem</code> オブジェクトとして公開します。</p>
-<h3 id="_11">使用量の集計</h3>
-<p>完了したモデルレスポンスに使用量が含まれる場合、SDK の OpenAI <code>RealtimeModel</code> トランスポートは、<code>raw_model_event</code> 内で <a class="autorefs autorefs-internal" title="RealtimeModelUsageEvent
+<p>UI の状態管理に最も役立つイベントは、通常 <code>history_added</code> と <code>history_updated</code> です。これらは、ユーザーメッセージ、アシスタントメッセージ、ツール呼び出しを含むセッションのローカル履歴を <code>RealtimeItem</code> オブジェクトとして公開します。</p>
+<h3 id="usage-accounting">使用量の集計</h3>
+<p>完了したモデルレスポンスに使用量が含まれている場合、SDK の OpenAI <code>RealtimeModel</code> トランスポートは、<code>raw_model_event</code> 内で <a class="autorefs autorefs-internal" title="RealtimeModelUsageEvent
 
 
   
       dataclass
-  " href="../../../ref/realtime/model_events/#agents.realtime.model_events.RealtimeModelUsageEvent"><code>RealtimeModelUsageEvent</code></a> を発行します。その <code>usage</code> フィールドには、そのレスポンスのトークン数が含まれます。また、<code>input_tokens_details</code> と <code>output_tokens_details</code> には、モダリティ別の内訳が任意で含まれます。</p>
-<p>セッションは各レスポンスの使用量を、共有される <a class="autorefs autorefs-internal" title="usage
+  " href="../../../ref/realtime/model_events/#agents.realtime.model_events.RealtimeModelUsageEvent"><code>RealtimeModelUsageEvent</code></a> を発行します。その <code>usage</code> フィールドには、そのレスポンスのトークン数が含まれ、<code>input_tokens_details</code> と <code>output_tokens_details</code> には任意のモダリティ別内訳が含まれます。</p>
+<p>また、セッションは各レスポンスの使用量を共有の <a class="autorefs autorefs-internal" title="usage
 
 
   
       class-attribute
       instance-attribute
-  " href="../../../ref/run_context/#agents.run_context.RunContextWrapper.usage"><code>RunContextWrapper.usage</code></a> にも追加します。ライブセッションの累積使用量を確認するには、<code>agent_end</code> など、その後の高レベルイベントの <code>event.info.context.usage</code> から読み取ります。</p>
+  " href="../../../ref/run_context/#agents.run_context.RunContextWrapper.usage"><code>RunContextWrapper.usage</code></a> に加算します。ライブセッションの累積使用量を確認するには、後続の <code>agent_end</code> などの高レベルイベントで <code>event.info.context.usage</code> から読み取ります。</p>
 <div class="language-python highlight"><pre><span></span><code><span id="__span-7-1"><a id="__codelineno-7-1" name="__codelineno-7-1" href="#__codelineno-7-1"></a><span class="kn">from</span><span class="w"> </span><span class="nn">agents.realtime</span><span class="w"> </span><span class="kn">import</span> <span class="n">RealtimeModelUsageEvent</span>
 </span><span id="__span-7-2"><a id="__codelineno-7-2" name="__codelineno-7-2" href="#__codelineno-7-2"></a>
 </span><span id="__span-7-3"><a id="__codelineno-7-3" name="__codelineno-7-3" href="#__codelineno-7-3"></a><span class="k">async</span> <span class="k">for</span> <span class="n">event</span> <span class="ow">in</span> <span class="n">session</span><span class="p">:</span>
-</span><span id="__span-7-4"><a id="__codelineno-7-4" name="__codelineno-7-4" href="#__codelineno-7-4"></a>    <span class="k">if</span> <span class="n">event</span><span class="o">.</span><span class="n">type</span> <span class="o">==</span> <span class="s2">&quot;raw_model_event&quot;</span> <span class="ow">and</span> <span class="nb">isinstance</span><span class="p">(</span>
-</span><span id="__span-7-5"><a id="__codelineno-7-5" name="__codelineno-7-5" href="#__codelineno-7-5"></a>        <span class="n">event</span><span class="o">.</span><span class="n">data</span><span class="p">,</span> <span class="n">RealtimeModelUsageEvent</span>
-</span><span id="__span-7-6"><a id="__codelineno-7-6" name="__codelineno-7-6" href="#__codelineno-7-6"></a>    <span class="p">):</span>
-</span><span id="__span-7-7"><a id="__codelineno-7-7" name="__codelineno-7-7" href="#__codelineno-7-7"></a>        <span class="n">response_usage</span> <span class="o">=</span> <span class="n">event</span><span class="o">.</span><span class="n">data</span><span class="o">.</span><span class="n">usage</span>
-</span><span id="__span-7-8"><a id="__codelineno-7-8" name="__codelineno-7-8" href="#__codelineno-7-8"></a>        <span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Response tokens:&quot;</span><span class="p">,</span> <span class="n">response_usage</span><span class="o">.</span><span class="n">total_tokens</span><span class="p">)</span>
-</span><span id="__span-7-9"><a id="__codelineno-7-9" name="__codelineno-7-9" href="#__codelineno-7-9"></a>        <span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Input modalities:&quot;</span><span class="p">,</span> <span class="n">event</span><span class="o">.</span><span class="n">data</span><span class="o">.</span><span class="n">input_tokens_details</span><span class="p">)</span>
-</span><span id="__span-7-10"><a id="__codelineno-7-10" name="__codelineno-7-10" href="#__codelineno-7-10"></a>        <span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Output modalities:&quot;</span><span class="p">,</span> <span class="n">event</span><span class="o">.</span><span class="n">data</span><span class="o">.</span><span class="n">output_tokens_details</span><span class="p">)</span>
-</span><span id="__span-7-11"><a id="__codelineno-7-11" name="__codelineno-7-11" href="#__codelineno-7-11"></a>    <span class="k">elif</span> <span class="n">event</span><span class="o">.</span><span class="n">type</span> <span class="o">==</span> <span class="s2">&quot;agent_end&quot;</span><span class="p">:</span>
-</span><span id="__span-7-12"><a id="__codelineno-7-12" name="__codelineno-7-12" href="#__codelineno-7-12"></a>        <span class="n">session_usage</span> <span class="o">=</span> <span class="n">event</span><span class="o">.</span><span class="n">info</span><span class="o">.</span><span class="n">context</span><span class="o">.</span><span class="n">usage</span>
-</span><span id="__span-7-13"><a id="__codelineno-7-13" name="__codelineno-7-13" href="#__codelineno-7-13"></a>        <span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Session tokens:&quot;</span><span class="p">,</span> <span class="n">session_usage</span><span class="o">.</span><span class="n">total_tokens</span><span class="p">)</span>
+</span><span id="__span-7-4"><a id="__codelineno-7-4" name="__codelineno-7-4" href="#__codelineno-7-4"></a>    <span class="k">if</span> <span class="n">event</span><span class="o">.</span><span class="n">type</span> <span class="o">==</span> <span class="s2">&quot;raw_model_event&quot;</span> <span class="ow">and</span> <span class="nb">isinstance</span><span class="p">(</span><span class="n">event</span><span class="o">.</span><span class="n">data</span><span class="p">,</span> <span class="n">RealtimeModelUsageEvent</span><span class="p">):</span>
+</span><span id="__span-7-5"><a id="__codelineno-7-5" name="__codelineno-7-5" href="#__codelineno-7-5"></a>        <span class="n">response_usage</span> <span class="o">=</span> <span class="n">event</span><span class="o">.</span><span class="n">data</span><span class="o">.</span><span class="n">usage</span>
+</span><span id="__span-7-6"><a id="__codelineno-7-6" name="__codelineno-7-6" href="#__codelineno-7-6"></a>        <span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Response tokens:&quot;</span><span class="p">,</span> <span class="n">response_usage</span><span class="o">.</span><span class="n">total_tokens</span><span class="p">)</span>
+</span><span id="__span-7-7"><a id="__codelineno-7-7" name="__codelineno-7-7" href="#__codelineno-7-7"></a>        <span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Input modalities:&quot;</span><span class="p">,</span> <span class="n">event</span><span class="o">.</span><span class="n">data</span><span class="o">.</span><span class="n">input_tokens_details</span><span class="p">)</span>
+</span><span id="__span-7-8"><a id="__codelineno-7-8" name="__codelineno-7-8" href="#__codelineno-7-8"></a>        <span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Output modalities:&quot;</span><span class="p">,</span> <span class="n">event</span><span class="o">.</span><span class="n">data</span><span class="o">.</span><span class="n">output_tokens_details</span><span class="p">)</span>
+</span><span id="__span-7-9"><a id="__codelineno-7-9" name="__codelineno-7-9" href="#__codelineno-7-9"></a>    <span class="k">elif</span> <span class="n">event</span><span class="o">.</span><span class="n">type</span> <span class="o">==</span> <span class="s2">&quot;agent_end&quot;</span><span class="p">:</span>
+</span><span id="__span-7-10"><a id="__codelineno-7-10" name="__codelineno-7-10" href="#__codelineno-7-10"></a>        <span class="n">session_usage</span> <span class="o">=</span> <span class="n">event</span><span class="o">.</span><span class="n">info</span><span class="o">.</span><span class="n">context</span><span class="o">.</span><span class="n">usage</span>
+</span><span id="__span-7-11"><a id="__codelineno-7-11" name="__codelineno-7-11" href="#__codelineno-7-11"></a>        <span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Session tokens:&quot;</span><span class="p">,</span> <span class="n">session_usage</span><span class="o">.</span><span class="n">total_tokens</span><span class="p">)</span>
 </span></code></pre></div>
-<p>使用量は、モデルプロバイダーが完了したレスポンスに使用量を含めた場合にのみ報告されます。累積値の対象は、その <code>RealtimeSession</code> が受信したレスポンスです。複数のセッションを横断した合計ではありません。</p>
-<h3 id="_12">中断と再生トラッキング</h3>
-<p>ユーザーがアシスタントを中断すると、セッションは <code>audio_interrupted</code> を発行し、ユーザーが実際に聞いた内容とサーバー側の会話が一致するように履歴を更新します。</p>
-<p>低レイテンシーのローカル再生では、通常はデフォルトの再生トラッカーで十分です。リモート再生や遅延再生、特に電話通信では、生成された音声がすべてすでに聞かれたと見なすのではなく、実際の再生位置で中断されたレスポンスを切り詰めるために、<a class="autorefs autorefs-internal" title="RealtimePlaybackTracker" href="../../../ref/realtime/model/#agents.realtime.model.RealtimePlaybackTracker"><code>RealtimePlaybackTracker</code></a> を使用します。</p>
-<p><a href="https://github.com/openai/openai-agents-python/tree/main/examples/realtime/twilio/twilio_handler.py"><code>examples/realtime/twilio/twilio_handler.py</code></a> の Twilio コード例で、このパターンを確認できます。</p>
-<h2 id="_13">ツール、承認、ハンドオフ、ガードレール</h2>
-<h3 id="_14">関数ツール</h3>
-<p>リアルタイムエージェントは、ライブ会話中の関数ツールをサポートします。</p>
+<p>使用量が報告されるのは、モデルプロバイダーが完了レスポンスに使用量を含める場合に限られます。累積値の対象は、その <code>RealtimeSession</code> が受信したレスポンスです。複数セッションをまたぐ合計ではありません。</p>
+<h3 id="interruptions-and-playback-tracking">中断と再生追跡</h3>
+<p>組み込みの OpenAI Realtime トランスポートでは、<code>await session.interrupt()</code> はテキストのみのレスポンスを含むアクティブなモデルレスポンスのキャンセルを要求します。アプリが音声をバッファリングする場合は、セッションが <code>audio_interrupted</code> を発行した時点でローカル再生を停止してください。</p>
+<p>低レイテンシーのローカル再生では、通常はデフォルトの再生トラッカーで十分です。リモート再生や遅延再生、特にテレフォニーでは、<a class="autorefs autorefs-internal" title="RealtimePlaybackTracker" href="../../../ref/realtime/model/#agents.realtime.model.RealtimePlaybackTracker"><code>RealtimePlaybackTracker</code></a> を使用してください。これにより、生成された音声がすべてすでに再生されたと仮定するのではなく、実際の再生位置で中断されたレスポンスが切り詰められます。</p>
+<p><a href="https://github.com/openai/openai-agents-python/tree/main/examples/realtime/twilio/twilio_handler.py"><code>examples/realtime/twilio/twilio_handler.py</code></a> の Twilio コード例では、このパターンを示しています。</p>
+<p>レスポンスを中断しても、実行中の関数ツールがキャンセルされたり、その効果が取り消されたりすることはありません。<code>async_tool_calls=True</code>（デフォルト）では、セッションはツールをバックグラウンドで実行します。SDK がツールの実行結果を送信する前に、モデルが後続のメッセージへ応答することがあります。ツールの実行中に、SDK がプレースホルダーの実行結果を送信することはありません。<code>async_tool_calls=False</code> では、セッションは関数呼び出しを処理しながらツールを待機するため、応答が遅延する可能性があります。</p>
+<p>たとえば、各返金処理に、アプリが決済サービスで検索できる ID を割り当てます。ユーザーが返金の停止を求めた場合は、停止要求をすぐに受け付けたことを伝えます。結果を報告したり再試行したりする前に、ID を使用して返金状況を確認してください。サービスにまだ記録がない場合でも、ツールが返金を送信する可能性があります。結果が不明な間は、確認中であることをユーザーに伝え、再試行しないでください。</p>
+<h2 id="tools-approvals-handoffs-and-guardrails">ツール、承認、ハンドオフ、ガードレール</h2>
+<h3 id="function-tools">関数ツール</h3>
+<p>Realtime エージェントは、ライブ会話中の関数ツールをサポートします。</p>
 <div class="language-python highlight"><pre><span></span><code><span id="__span-8-1"><a id="__codelineno-8-1" name="__codelineno-8-1" href="#__codelineno-8-1"></a><span class="kn">from</span><span class="w"> </span><span class="nn">agents.decorators</span><span class="w"> </span><span class="kn">import</span> <span class="n">tool</span>
 </span><span id="__span-8-2"><a id="__codelineno-8-2" name="__codelineno-8-2" href="#__codelineno-8-2"></a>
 </span><span id="__span-8-3"><a id="__codelineno-8-3" name="__codelineno-8-3" href="#__codelineno-8-3"></a>
@@ -2027,16 +2417,16 @@
 </span><span id="__span-8-13"><a id="__codelineno-8-13" name="__codelineno-8-13" href="#__codelineno-8-13"></a>    <span class="n">tools</span><span class="o">=</span><span class="p">[</span><span class="n">get_weather</span><span class="p">],</span>
 </span><span id="__span-8-14"><a id="__codelineno-8-14" name="__codelineno-8-14" href="#__codelineno-8-14"></a><span class="p">)</span>
 </span></code></pre></div>
-<h3 id="_15">ツール承認</h3>
-<p>関数ツールでは、実行前に人間による承認を必須にできます。この場合、セッションは <code>tool_approval_required</code> を発行し、<code>approve_tool_call()</code> または <code>reject_tool_call()</code> を呼び出すまでツールの実行を一時停止します。</p>
-<p>ツールに入力ガードレールもある場合、承認後の実行直前にそれらのガードレールが実行されます。承認イベントが発行される前に実行するには、<code>RealtimeRunner(..., config={"tool_execution": {"pre_approval_tool_input_guardrails": True}})</code> を指定してランナーを作成します。この承認前チェックを通過した呼び出しも、承認後の実行前に再度チェックされます。</p>
+<h3 id="tool-approvals">ツールの承認</h3>
+<p>関数ツールでは、実行前に人間による承認を必須にできます。その場合、セッションは <code>tool_approval_required</code> を発行し、<code>approve_tool_call()</code> または <code>reject_tool_call()</code> が呼び出されるまでツールの実行を一時停止します。</p>
+<p>ツールに入力ガードレールも設定されている場合、承認後、実行直前にそのガードレールが実行されます。承認イベントが発行される前にガードレールを実行するには、<code>RealtimeRunner(..., config={"tool_execution": {"pre_approval_tool_input_guardrails": True}})</code> を指定して Runner を作成します。この事前承認チェックを通過した呼び出しも、承認後、実行前に再度チェックされます。</p>
 <div class="language-python highlight"><pre><span></span><code><span id="__span-9-1"><a id="__codelineno-9-1" name="__codelineno-9-1" href="#__codelineno-9-1"></a><span class="k">async</span> <span class="k">for</span> <span class="n">event</span> <span class="ow">in</span> <span class="n">session</span><span class="p">:</span>
 </span><span id="__span-9-2"><a id="__codelineno-9-2" name="__codelineno-9-2" href="#__codelineno-9-2"></a>    <span class="k">if</span> <span class="n">event</span><span class="o">.</span><span class="n">type</span> <span class="o">==</span> <span class="s2">&quot;tool_approval_required&quot;</span><span class="p">:</span>
 </span><span id="__span-9-3"><a id="__codelineno-9-3" name="__codelineno-9-3" href="#__codelineno-9-3"></a>        <span class="k">await</span> <span class="n">session</span><span class="o">.</span><span class="n">approve_tool_call</span><span class="p">(</span><span class="n">event</span><span class="o">.</span><span class="n">call_id</span><span class="p">)</span>
 </span></code></pre></div>
-<p>具体的なサーバー側の承認ループについては、<a href="https://github.com/openai/openai-agents-python/tree/main/examples/realtime/app/server.py"><code>examples/realtime/app/server.py</code></a> を参照してください。Human-in-the-loop のドキュメントでも、<a href="../../human_in_the_loop/">Human in the loop</a> でこのフローを参照しています。</p>
-<h3 id="_16">ハンドオフ</h3>
-<p>リアルタイムハンドオフを使用すると、あるエージェントから別の専門エージェントへライブ会話を引き継げます。</p>
+<p>具体的なサーバーサイド承認ループについては、<a href="https://github.com/openai/openai-agents-python/tree/main/examples/realtime/app/server.py"><code>examples/realtime/app/server.py</code></a> を参照してください。Human-in-the-loop のドキュメントでも、<a href="../../human_in_the_loop/">Human in the loop</a>でこのフローを参照しています。</p>
+<h3 id="handoffs">ハンドオフ</h3>
+<p>Realtime ハンドオフを使用すると、あるエージェントから別のスペシャリストへライブ会話を引き継げます。</p>
 <div class="language-python highlight"><pre><span></span><code><span id="__span-10-1"><a id="__codelineno-10-1" name="__codelineno-10-1" href="#__codelineno-10-1"></a><span class="kn">from</span><span class="w"> </span><span class="nn">agents.realtime</span><span class="w"> </span><span class="kn">import</span> <span class="n">RealtimeAgent</span><span class="p">,</span> <span class="n">realtime_handoff</span>
 </span><span id="__span-10-2"><a id="__codelineno-10-2" name="__codelineno-10-2" href="#__codelineno-10-2"></a>
 </span><span id="__span-10-3"><a id="__codelineno-10-3" name="__codelineno-10-3" href="#__codelineno-10-3"></a><span class="n">billing_agent</span> <span class="o">=</span> <span class="n">RealtimeAgent</span><span class="p">(</span>
@@ -2055,9 +2445,9 @@
 </span><span id="__span-10-16"><a id="__codelineno-10-16" name="__codelineno-10-16" href="#__codelineno-10-16"></a>    <span class="p">],</span>
 </span><span id="__span-10-17"><a id="__codelineno-10-17" name="__codelineno-10-17" href="#__codelineno-10-17"></a><span class="p">)</span>
 </span></code></pre></div>
-<p>ハンドオフとして直接使用される <code>RealtimeAgent</code> オブジェクトは自動的にラップされます。また、<code>realtime_handoff(...)</code> を使用すると、名前、説明、検証、コールバック、利用可否をカスタマイズできます。リアルタイムハンドオフでは、通常のハンドオフの <code>input_filter</code> はサポートされていません。</p>
-<h3 id="_17">ガードレール</h3>
-<p>リアルタイムエージェントは、エージェントのレスポンスに対する出力ガードレールと、関数ツール呼び出しに対する入力ガードレールをサポートします。出力ガードレールのチェックはデバウンスされます。各チェックは、部分的な差分ごとではなく、蓄積された出力テキストと音声文字起こしの差分に対して実行され、例外を発生させる代わりに <code>guardrail_tripped</code> を発行します。</p>
+<p>ハンドオフとして直接使用される <code>RealtimeAgent</code> オブジェクトは自動的にラップされます。また、<code>realtime_handoff(...)</code> を使用すると、名前、説明、検証、コールバック、利用可否をカスタマイズできます。Realtime ハンドオフは、通常のハンドオフの <code>input_filter</code> をサポートして<strong>いません</strong>。</p>
+<h3 id="guardrails">ガードレール</h3>
+<p>Realtime エージェントは、エージェントのレスポンスに対する出力ガードレールと、関数ツール呼び出しに対する入力ガードレールをサポートします。出力ガードレールのチェックはデバウンスされます。各チェックは、部分的なデルタごとではなく、累積された出力テキストと音声文字起こしのデルタに対して実行され、例外を発生させる代わりに <code>guardrail_tripped</code> を発行します。1 つのデルタがスケジュールするチェックは最大 1 回です。そのデルタが複数の <code>debounce_text_length</code> 境界を越えた場合、SDK は、後続の小さなデルタの後に追いつくためのチェックをスケジュールするのではなく、次の境界をそれらすべてより先へ進めます。</p>
 <div class="language-python highlight"><pre><span></span><code><span id="__span-11-1"><a id="__codelineno-11-1" name="__codelineno-11-1" href="#__codelineno-11-1"></a><span class="kn">from</span><span class="w"> </span><span class="nn">agents.guardrail</span><span class="w"> </span><span class="kn">import</span> <span class="n">GuardrailFunctionOutput</span><span class="p">,</span> <span class="n">OutputGuardrail</span>
 </span><span id="__span-11-2"><a id="__codelineno-11-2" name="__codelineno-11-2" href="#__codelineno-11-2"></a>
 </span><span id="__span-11-3"><a id="__codelineno-11-3" name="__codelineno-11-3" href="#__codelineno-11-3"></a>
@@ -2074,11 +2464,11 @@
 </span><span id="__span-11-14"><a id="__codelineno-11-14" name="__codelineno-11-14" href="#__codelineno-11-14"></a>    <span class="n">output_guardrails</span><span class="o">=</span><span class="p">[</span><span class="n">OutputGuardrail</span><span class="p">(</span><span class="n">guardrail_function</span><span class="o">=</span><span class="n">sensitive_data_check</span><span class="p">)],</span>
 </span><span id="__span-11-15"><a id="__codelineno-11-15" name="__codelineno-11-15" href="#__codelineno-11-15"></a><span class="p">)</span>
 </span></code></pre></div>
-<p>音声文字起こしに対してリアルタイム出力ガードレールが作動すると、セッションはアクティブなレスポンスを中断し、<code>response.cancel</code> を強制し、<code>guardrail_tripped</code> を発行します。さらに、作動したガードレールの名前を含むフォローアップのユーザーメッセージを送信し、モデルが代替レスポンスを生成できるようにします。トリップワイヤーが作動した時点で音声の一部がすでにバッファリングされている可能性があるため、音声プレイヤーでは引き続き <code>audio_interrupted</code> を監視し、ローカル再生を直ちに停止する必要があります。組み込みの OpenAI Realtime トランスポートでは、チェック対象のレスポンスが終了した後にガードレールチェックが完了した場合、セッションはそのレスポンスのバッファリング済み再生だけを中断し、後から開始されたレスポンスはキャンセルしません。テキストのみの出力では、代わりにレスポンス単位の <code>response.cancel</code> を送信します。停止すべき音声再生がないため、<code>audio_interrupted</code> は発行されません。組み込みの OpenAI Realtime モデルを使用する場合、テキストのみの経路でも同じ <code>guardrail_tripped</code> イベントとフォローアップのユーザーメッセージが発行されます。</p>
-<p>カスタム <code>RealtimeModel</code> トランスポートでは、同じ発生元レスポンス単位の音声中断動作を実現するため、<code>RealtimeModelSendInterrupt.response_id</code> と <code>playback_only</code> に従う必要があります。また、テキストのみの出力経路で復旧メッセージをサポートするには、<code>RealtimeModel.send_event_if()</code> をオーバーライドする必要があります。実装では、トランスポートで実際にイベントを確定する境界において、指定された条件を再チェックするか、条件チェックとイベントの確定をまとめて直列化する必要があります。デフォルト実装は復旧メッセージを安全にスキップします。条件を一度チェックしてからイベントを別途送信すると、そのチェックからイベントの確定までの間に別のレスポンスが開始される可能性があるためです。レスポンスのキャンセルと <code>guardrail_tripped</code> イベントは引き続き発生します。</p>
-<h2 id="sip">SIP と電話通信</h2>
-<p>Python SDK には、<a class="autorefs autorefs-internal" title="OpenAIRealtimeSIPModel" href="../../../ref/realtime/openai_realtime/#agents.realtime.openai_realtime.OpenAIRealtimeSIPModel"><code>OpenAIRealtimeSIPModel</code></a> を介した正式サポートの SIP アタッチフローが含まれています。</p>
-<p>Realtime Calls API 経由で着信した通話に対し、生成された <code>call_id</code> にエージェントセッションをアタッチする場合に使用します。</p>
+<p>Realtime 出力ガードレールが音声文字起こしでトリガーされると、セッションはアクティブなレスポンスを中断し、<code>response.cancel</code> を強制し、<code>guardrail_tripped</code> を発行します。さらに、トリガーされたガードレールの名前を含む後続のユーザーメッセージを送信し、モデルが代替レスポンスを生成できるようにします。トリップワイヤーが作動した時点ですでに一部の音声がバッファリングされている可能性があるため、音声プレーヤーでは引き続き <code>audio_interrupted</code> を監視し、ローカル再生を直ちに停止する必要があります。組み込みの OpenAI Realtime トランスポートでは、ガードレールのチェックが対象レスポンスの終了後に完了した場合、セッションはそのレスポンスのバッファリング済み再生のみを中断し、後から開始されたレスポンスはキャンセルしません。テキストのみの出力では、代わりにセッションがレスポンス単位の <code>response.cancel</code> を送信します。停止すべき音声再生がないため、<code>audio_interrupted</code> は発行しません。組み込みの OpenAI Realtime モデルを使用している場合、テキストのみの経路でも同じ <code>guardrail_tripped</code> イベントと後続のユーザーメッセージが発行されます。</p>
+<p>カスタム <code>RealtimeModel</code> トランスポートで同じ発生元レスポンス単位の音声中断動作を実現するには、<code>RealtimeModelSendInterrupt.response_id</code> と <code>playback_only</code> に従う必要があります。また、テキストのみの出力経路で復旧メッセージをサポートするには、<code>RealtimeModel.send_event_if()</code> をオーバーライドする必要があります。実装では、トランスポートが実際にイベントをコミットする境界で指定された条件を再チェックするか、条件チェックとイベントのコミットをまとめて直列化する必要があります。デフォルト実装では復旧メッセージを安全にスキップします。条件を一度確認してからイベントを別途送信すると、その確認とイベントのコミットの間に別のレスポンスが開始される可能性があるためです。レスポンスのキャンセルと <code>guardrail_tripped</code> イベントは引き続き発生します。</p>
+<h2 id="sip-and-telephony">SIP とテレフォニー</h2>
+<p>Python SDK には、<a class="autorefs autorefs-internal" title="OpenAIRealtimeSIPModel" href="../../../ref/realtime/openai_realtime/#agents.realtime.openai_realtime.OpenAIRealtimeSIPModel"><code>OpenAIRealtimeSIPModel</code></a> を介したファーストクラスの SIP 接続フローが含まれています。</p>
+<p>Realtime Calls API 経由で着信し、生成された <code>call_id</code> にエージェントセッションを接続する場合に使用します。</p>
 <div class="language-python highlight"><pre><span></span><code><span id="__span-12-1"><a id="__codelineno-12-1" name="__codelineno-12-1" href="#__codelineno-12-1"></a><span class="kn">from</span><span class="w"> </span><span class="nn">agents.realtime</span><span class="w"> </span><span class="kn">import</span> <span class="n">RealtimeRunner</span>
 </span><span id="__span-12-2"><a id="__codelineno-12-2" name="__codelineno-12-2" href="#__codelineno-12-2"></a><span class="kn">from</span><span class="w"> </span><span class="nn">agents.realtime.openai_realtime</span><span class="w"> </span><span class="kn">import</span> <span class="n">OpenAIRealtimeSIPModel</span>
 </span><span id="__span-12-3"><a id="__codelineno-12-3" name="__codelineno-12-3" href="#__codelineno-12-3"></a>
@@ -2092,15 +2482,15 @@
 </span><span id="__span-12-11"><a id="__codelineno-12-11" name="__codelineno-12-11" href="#__codelineno-12-11"></a>    <span class="k">async</span> <span class="k">for</span> <span class="n">event</span> <span class="ow">in</span> <span class="n">session</span><span class="p">:</span>
 </span><span id="__span-12-12"><a id="__codelineno-12-12" name="__codelineno-12-12" href="#__codelineno-12-12"></a>        <span class="o">...</span>
 </span></code></pre></div>
-<p>最初に通話を受け入れる必要があり、受け入れペイロードをエージェントから生成されたセッション設定と一致させたい場合は、<code>OpenAIRealtimeSIPModel.build_initial_session_payload(...)</code> を使用します。完全なフローは <a href="https://github.com/openai/openai-agents-python/tree/main/examples/realtime/twilio_sip/server.py"><code>examples/realtime/twilio_sip/server.py</code></a> にあります。</p>
-<h2 id="_18">低レベルアクセスとカスタムエンドポイント</h2>
-<p>基盤となるトランスポートオブジェクトには、<code>session.model</code> を介してアクセスできます。</p>
-<p>次のものが必要な場合に使用します。</p>
+<p>先に通話を受け付ける必要があり、受け付け時のペイロードをエージェントから導出されたセッション設定と一致させたい場合は、<code>OpenAIRealtimeSIPModel.build_initial_session_payload(...)</code> を使用します。完全なフローは <a href="https://github.com/openai/openai-agents-python/tree/main/examples/realtime/twilio_sip/server.py"><code>examples/realtime/twilio_sip/server.py</code></a> で確認できます。</p>
+<h2 id="low-level-access-and-custom-endpoints">低レベルアクセスとカスタムエンドポイント</h2>
+<p>基盤となるトランスポートオブジェクトには、<code>session.model</code> を通じてアクセスできます。</p>
+<p>次の場合に使用します。</p>
 <ul>
-<li><code>session.model.add_listener(...)</code> を使用したカスタムリスナー</li>
+<li><code>session.model.add_listener(...)</code> によるカスタムリスナー</li>
 <li><code>response.create</code> や <code>session.update</code> などの raw クライアントイベント</li>
-<li><code>model_config</code> を介したカスタムの <code>url</code>、<code>headers</code>、または <code>api_key</code> の処理</li>
-<li>既存のリアルタイム通話への <code>call_id</code> によるアタッチ</li>
+<li><code>model_config</code> を通じたカスタムの <code>url</code>、<code>headers</code>、または <code>api_key</code> の処理</li>
+<li>既存の Realtime 通話への <code>call_id</code> の接続</li>
 </ul>
 <p><code>RealtimeModelConfig</code> は次をサポートします。</p>
 <ul>
@@ -2111,7 +2501,7 @@
 <li><code>playback_tracker</code></li>
 <li><code>call_id</code></li>
 </ul>
-<p>このリポジトリに同梱されている <code>call_id</code> コード例は SIP です。より広範な Realtime API では、一部のサーバー側制御フローに <code>call_id</code> も使用しますが、ここでは Python コード例としてパッケージ化されていません。</p>
+<p>このリポジトリに同梱されている <code>call_id</code> コード例は SIP です。より広範な Realtime API では、一部のサーバーサイド制御フローに <code>call_id</code> も使用しますが、ここでは Python のコード例としてパッケージ化されていません。</p>
 <p>Azure OpenAI に接続する場合は、GA Realtime エンドポイント URL と明示的なヘッダーを渡します。次に例を示します。</p>
 <div class="language-python highlight"><pre><span></span><code><span id="__span-13-1"><a id="__codelineno-13-1" name="__codelineno-13-1" href="#__codelineno-13-1"></a><span class="n">session</span> <span class="o">=</span> <span class="k">await</span> <span class="n">runner</span><span class="o">.</span><span class="n">run</span><span class="p">(</span>
 </span><span id="__span-13-2"><a id="__codelineno-13-2" name="__codelineno-13-2" href="#__codelineno-13-2"></a>    <span class="n">model_config</span><span class="o">=</span><span class="p">{</span>
@@ -2128,13 +2518,13 @@
 </span><span id="__span-14-5"><a id="__codelineno-14-5" name="__codelineno-14-5" href="#__codelineno-14-5"></a>    <span class="p">}</span>
 </span><span id="__span-14-6"><a id="__codelineno-14-6" name="__codelineno-14-6" href="#__codelineno-14-6"></a><span class="p">)</span>
 </span></code></pre></div>
-<p><code>headers</code> を渡した場合、SDK は <code>Authorization</code> を自動的に追加しません。リアルタイムエージェントでは、従来のベータ版パス（<code>/openai/realtime?api-version=...</code>）を使用しないでください。</p>
-<h2 id="_19">関連資料</h2>
+<p><code>headers</code> を渡した場合、SDK は <code>Authorization</code> を自動的に追加しません。Realtime エージェントでは、従来のベータ版パス（<code>/openai/realtime?api-version=...</code>）を使用しないでください。</p>
+<h2 id="further-reading">関連情報</h2>
 <ul>
-<li><a href="../transport/">リアルタイムトランスポート</a></li>
+<li><a href="../transport/">Realtime トランスポート</a></li>
 <li><a href="../quickstart/">クイックスタート</a></li>
 <li><a href="https://developers.openai.com/api/docs/guides/realtime-conversations/">OpenAI Realtime の会話</a></li>
-<li><a href="https://developers.openai.com/api/docs/guides/realtime-server-controls/">OpenAI Realtime のサーバー側制御</a></li>
+<li><a href="https://developers.openai.com/api/docs/guides/realtime-server-controls/">OpenAI Realtime のサーバーサイド制御</a></li>
 <li><a href="https://github.com/openai/openai-agents-python/tree/main/examples/realtime"><code>examples/realtime</code></a></li>
 </ul>
 
@@ -2183,10 +2573,11 @@
     
     
       
-      <script id="__config" type="application/json">{"base": "../../..", "features": ["content.code.copy", "content.code.select", "navigation.path", "navigation.sections", "content.code.annotate"], "search": "../../../assets/javascripts/workers/search.d50fe291.min.js", "tags": null, "translations": {"clipboard.copied": "\u30b3\u30d4\u30fc\u3057\u307e\u3057\u305f", "clipboard.copy": "\u30af\u30ea\u30c3\u30d7\u30dc\u30fc\u30c9\u3078\u30b3\u30d4\u30fc", "search.result.more.one": "\u3053\u306e\u30da\u30fc\u30b8\u5185\u306b\u3082\u30461\u4ef6\u898b\u3064\u304b\u308a\u307e\u3057\u305f", "search.result.more.other": "\u3053\u306e\u30da\u30fc\u30b8\u5185\u306b\u3042\u3068#\u4ef6\u898b\u3064\u304b\u308a\u307e\u3057\u305f", "search.result.none": "\u4f55\u3082\u898b\u3064\u304b\u308a\u307e\u305b\u3093\u3067\u3057\u305f", "search.result.one": "1\u4ef6\u898b\u3064\u304b\u308a\u307e\u3057\u305f", "search.result.other": "#\u4ef6\u898b\u3064\u304b\u308a\u307e\u3057\u305f", "search.result.placeholder": "\u691c\u7d22\u30ad\u30fc\u30ef\u30fc\u30c9\u3092\u5165\u529b\u3057\u3066\u304f\u3060\u3055\u3044", "search.result.term.missing": "\u691c\u7d22\u306b\u542b\u307e\u308c\u306a\u3044", "select.version": "\u30d0\u30fc\u30b8\u30e7\u30f3\u5207\u308a\u66ff\u3048"}, "version": null}</script>
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../../..", "features": ["content.code.copy", "content.code.select", "navigation.path", "navigation.sections", "content.code.annotate"], "search": "../../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "\u30b3\u30d4\u30fc\u3057\u307e\u3057\u305f", "clipboard.copy": "\u30af\u30ea\u30c3\u30d7\u30dc\u30fc\u30c9\u3078\u30b3\u30d4\u30fc", "search.result.more.one": "\u3053\u306e\u30da\u30fc\u30b8\u5185\u306b\u3082\u30461\u4ef6\u898b\u3064\u304b\u308a\u307e\u3057\u305f", "search.result.more.other": "\u3053\u306e\u30da\u30fc\u30b8\u5185\u306b\u3042\u3068#\u4ef6\u898b\u3064\u304b\u308a\u307e\u3057\u305f", "search.result.none": "\u4f55\u3082\u898b\u3064\u304b\u308a\u307e\u305b\u3093\u3067\u3057\u305f", "search.result.one": "1\u4ef6\u898b\u3064\u304b\u308a\u307e\u3057\u305f", "search.result.other": "#\u4ef6\u898b\u3064\u304b\u308a\u307e\u3057\u305f", "search.result.placeholder": "\u691c\u7d22\u30ad\u30fc\u30ef\u30fc\u30c9\u3092\u5165\u529b\u3057\u3066\u304f\u3060\u3055\u3044", "search.result.term.missing": "\u691c\u7d22\u306b\u542b\u307e\u308c\u306a\u3044", "select.version": "\u30d0\u30fc\u30b8\u30e7\u30f3\u5207\u308a\u66ff\u3048"}, "version": null}</script>
     
     
-      <script src="../../../assets/javascripts/bundle.50899def.min.js"></script>
+      <script src="../../../assets/javascripts/bundle.d7400e89.min.js"></script>
       
     
   </body>
